@@ -1,0 +1,74 @@
+{
+  "versao": 1,
+  "noticias": [
+    {
+      "id": "kyuubi-dez-2026",
+      "titulo": "A raposa de nove caudas despertou",
+      "etiqueta": "Evento",
+      "data": "2026-12-20",
+      "inicio": "2026-12-20T18:00",
+      "fim": "2026-12-28T23:59",
+      "destaque": true,
+      "imagem": "imagens/kyuubi.jpg",
+      "resumo": "Reúna seu time e enfrente a Kyuubi nos arredores de Konoha. Recompensas raras para quem sobreviver.",
+      "link": ""
+    },
+    {
+      "id": "guerra-sabado",
+      "titulo": "Guerra ninja de sábado",
+      "etiqueta": "Evento",
+      "repetir": { "dias": ["sab"], "hora": "20:00", "duracao": "2h" },
+      "anunciar": "2d",
+      "destaque": true,
+      "imagem": "imagens/criacao.jpg",
+      "resumo": "Todo sábado às 20h: as aldeias se enfrentam no campo de batalha. Junte-se ao seu esquadrão.",
+      "link": ""
+    },
+    {
+      "id": "arvore-habilidades",
+      "titulo": "Árvore de habilidades e jutsus tipo 1, 2 e 3",
+      "etiqueta": "Atualização",
+      "data": "2026-12-18",
+      "destaque": true,
+      "imagem": "imagens/arvore.jpg",
+      "resumo": "Gaste seus pontos, monte sua barra de técnicas e libere a sua ultimate.",
+      "link": ""
+    },
+    {
+      "id": "kunai-fio",
+      "titulo": "Kunai com fio: gancho e salto pelos telhados",
+      "etiqueta": "Atualização",
+      "data": "2026-12-18",
+      "destaque": true,
+      "imagem": "imagens/kunai.jpg",
+      "resumo": "Saque com C, arremesse e puxe-se até o alvo. Perfeito para fugir ou chegar primeiro.",
+      "link": ""
+    },
+    {
+      "id": "criacao-personagem",
+      "titulo": "Crie o seu ninja do zero",
+      "etiqueta": "Anúncio",
+      "data": "2026-12-16",
+      "link": ""
+    },
+    {
+      "id": "missoes-rank-c",
+      "titulo": "Missões de rank C no portão de Konoha",
+      "etiqueta": "Missões",
+      "data": "2026-12-14",
+      "link": ""
+    },
+    {
+      "id": "natal-2026",
+      "titulo": "Evento de Natal: presentes na praça de Konoha",
+      "etiqueta": "Evento",
+      "inicio": "2026-12-24T18:00",
+      "fim": "2026-12-26T23:59",
+      "anunciar": "2d",
+      "destaque": true,
+      "imagem": "imagens/arvore.jpg",
+      "resumo": "Passe na praça de Konoha na noite de Natal e pegue o seu presente.",
+      "link": ""
+    }
+  ]
+}
